@@ -1,0 +1,26 @@
+name: Report a problem
+description: Something in LastFed doesn't work as it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Everything here is public, so please don't include personal details. Blank out names and emails in screenshots.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what you saw instead.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: LastFed version
+      description: In Settings › About, for example 0.0.2.
+    validations:
+      required: true
+  - type: input
+    id: phone
+    attributes:
+      label: Phone and Android version
+      description: For example, Pixel 8, Android 16.

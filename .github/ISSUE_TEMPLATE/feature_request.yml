@@ -1,0 +1,24 @@
+name: Suggest a feature
+description: An idea for something LastFed could do.
+labels: [feature request]
+body:
+  - type: markdown
+    attributes:
+      value: Everything here is public, so please don't include personal details.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: The job you want done, in your own words. For example, "log feeds for a whole rack at once".
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How do you picture it working?
+      description: Optional. A rough idea is fine.
+  - type: input
+    id: animals
+    attributes:
+      label: What do you keep, and roughly how many?
+      description: Optional. It helps us see who needs the feature.
