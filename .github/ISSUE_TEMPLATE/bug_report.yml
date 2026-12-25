@@ -4,23 +4,58 @@ labels: [bug]
 body:
   - type: markdown
     attributes:
-      value: Everything here is public, so please don't include personal details. Blank out names and emails in screenshots.
+      value: |
+        **Everything here is public,** so please don't include personal details. Blank out names and emails in screenshots.
+
+        In the phone app you can also send a report privately, with a log that helps us find the cause: **Settings › About › Send a bug report**.
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where did it happen?
+      options:
+        - Phone app
+        - Web app (app.lastfed.co.uk)
+        - Website or emails
+    validations:
+      required: true
   - type: textarea
     id: what
     attributes:
       label: What happened?
-      description: What you did, what you expected, and what you saw instead.
+      description: What you saw, and what you expected instead.
     validations:
       required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What were you doing just before?
+      description: Step by step if you can, so we can make it happen too.
+      placeholder: |
+        1. Opened an animal
+        2. Pressed Refused
+        3. …
+    validations:
+      required: true
+  - type: dropdown
+    id: often
+    attributes:
+      label: How often does it happen?
+      options:
+        - Every time
+        - Sometimes
+        - Once so far
   - type: input
     id: version
     attributes:
       label: LastFed version
-      description: In Settings › About, for example 0.0.2.
-    validations:
-      required: true
+      description: For the phone app. It's in Settings › About.
   - type: input
-    id: phone
+    id: device
     attributes:
-      label: Phone and Android version
-      description: For example, Pixel 8, Android 16.
+      label: Phone and Android version, or browser
+      description: For example, Pixel 8 with Android 16, or Firefox on Windows.
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else?
+      description: Optional. Screenshots can go here, or the reference from a bug report you sent in the app.
